@@ -1,6 +1,6 @@
 source "https://rubygems.org"
 
-gem "metanorma-cli", github: "metanorma/metanorma-cli", branch: "main"
+gem "metanorma-cli"
 #gem "sassc"
 gem "debug"
 gem "relaton", "~> 3.0"
