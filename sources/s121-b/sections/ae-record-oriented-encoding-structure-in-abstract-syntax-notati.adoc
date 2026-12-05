@@ -1,15 +1,18 @@
 [appendix,obligation=normative]
-[[annex-record-oriented-encoding-structure-in-abstract-syntax-notati]]
-== Record Oriented Encoding Structure
- in Abstract Syntax Notation ASN.1
+[[annex-e]]
+== Record Oriented Encoding Structure in Abstract Syntax Notation ASN.1
 
-This Appendix describes the structure of the Explicit Text Record Oriented Format using the Abstract Syntax Notation (ASN.1). A description of the ASN.1 description language is given in Appendix B. 
+This Appendix describes the structure of the Explicit Text Record Oriented Format
+using the Abstract Syntax Notation (ASN.1). A description of the ASN.1 description
+language is given in Appendix B.
 
-The metadata elements are derived from the S-121 Product Specification that themselves are derived from S-100. Additional metadata may be added in accordance with S-100 and ISO 19115 Geographic Information Metadata. 
+The metadata elements are derived from the S-121 Product Specification that
+themselves are derived from S-100. Additional metadata may be added in accordance
+with S-100 and <<ISO_19115_2003>> Geographic Information Metadata.
 
 *S-121 Data Set Abstract Syntax*
 
-[source]
+[source%unnumbered]
 ----
 -- ---- Dataset Structure  ---
 -- An S121 Data set consists of a Sequence of Blocks corresponding to each type of information element
@@ -102,13 +105,13 @@ BlockID
 -- formatted character string consisting of a
 -- namespace followed by a dash followed by a
 -- number. The namespace is derived from the
--- name of the object such as “Right”.
+-- name of the object such as "Right".
 
     }
 NameAsID     ::= Graphic String     -- Unique character string corresponding to a
--- name taken from the “sourceDocumentName”
+-- name taken from the "sourceDocumentName"
 -- attribute of a Source object or the
--- “partyName” attribute of a Party object or
+-- "partyName" attribute of a Party object or
             -- from other unique names associated with an
              -- object.
 -- ---- Group Structure  ---
@@ -194,278 +197,145 @@ RecordElement     ::=
         Fraction    -- Fraction data value
         Boolean    -- Boolean data value
     }
-----
-
 --   Structured or Formatted Character Strings ------------------------------------------------
-
 Oid_FormattedCharacterString
-
  ::= SEQUENCE  { GraphicString -- namespace
-
    DASH_Delimiter -- dashDelimiter
-
    GraphicString -- localId
-
  }
-
 --   ---------------------------------------
-
 -- A number of coordinate formats are permitted; however, it is recommended that only one coordinate format be
-
--- used for one type of coordinate in a dataset. Indicators of East / West and North / South may be either 
-
--- E / W and N / S or + / -. When + and – are used the + is optional.
-
-Coordinate      
-
+-- used for one type of coordinate in a dataset. Indicators of East / West and North / South may be either
+-- E / W and N / S or + / -. When + and -- are used the + is optional.
+Coordinate
  ::= Choice  { [1] DegreeMinuteSecondDecimalSecondsCardinal -- (N/S or E/W) DD MM SS.S
-
    [2] DegreeMinuteDecimalMinutesCardinal -- (N/S or E/W) DD MM.M
-
    [3] DegreeDeimalDegreeCardinal -- (N/S or E/W) DD.D
-
   [3] DegreeMinuteSecondDecimalSecondsSign -- (+ or -) DD MM SS.S
-
   [3] DegreeMinuteDecimalMinutesSign -- (+ or -) DD MM.M
-
   [3] DegreeDeimalDegreeSign -- (+ or -) DD.D
-
  }
-
 DegreeMinuteSecondDecimalSecondsCardinal
-
- ::= SEQUENCE  { CHOICE { Cardinal Direction -- Cardinal Direction +
--- {“N”,“S”,“E,“W”
-
+ ::= SEQUENCE  { CHOICE { Cardinal Direction -- Cardinal Direction
+-- {"N","S","E,"W"
    GraphicString   -- Degrees
-
     SPACE -- Space Delimiter
-
    GraphicString   -- Minutes
-
     SPACE -- Space Delimiter
-
    GraphicString   -- Seconds
-
     Decimal_Point_Delimiter  OPTIONAL -- Decimal Point Delimiter
-
    GraphicString   -- Decimal Seconds
-
  }
-
 DegreeMinuteDecimalMinutesCardinal
-
- ::= SEQUENCE  { CHOICE { Cardinal Direction -- Cardinal Direction +
--- {“N”,“S”,“E,“W”
-
+ ::= SEQUENCE  { CHOICE { Cardinal Direction -- Cardinal Direction
+-- {"N","S","E,"W"
    GraphicString   -- Degrees
-
     SPACE -- Space Delimiter
-
    GraphicString   -- Minutes
-
     Decimal_Point_Delimiter  OPTIONAL -- Decimal Point Delimiter
-
    GraphicString  OPTIONAL -- Decimal Minutes
-
  }
-
 DegreeDecimalDegreeCardinal
-
- ::= SEQUENCE  { CHOICE { Cardinal Direction -- Cardinal Direction +
--- {“N”,“S”,“E,“W”
-
+ ::= SEQUENCE  { CHOICE { Cardinal Direction -- Cardinal Direction
+-- {"N","S","E,"W"
    GraphicString   -- Degrees
-
     Decimal_Point_Delimiter  OPTIONAL -- Decimal Point Delimiter
-
    GraphicString  OPTIONAL -- Decimal Degrees
-
  }
-
 DegreeMinuteSecondDecimalSecondsSign
-
- ::= SEQUENCE  { CHOICE { Signed Direction -- Signed Direction “+”,“-“
-
+ ::= SEQUENCE  { CHOICE { Signed Direction -- Signed Direction "+","-"
    GraphicString   -- Degrees
-
     SPACE -- Space Delimiter
-
    GraphicString   -- Minutes
-
     SPACE -- Space Delimiter
-
    GraphicString   -- Seconds
-
     Decimal_Point_Delimiter  OPTIONAL -- Decimal Point Delimiter
-
    GraphicString   -- Decimal Seconds
-
  }
-
 DegreeMinuteDecimalMinutesSign
-
- ::= SEQUENCE  { CHOICE { Signed Direction -- Signed Direction “+”,“-“
-
+ ::= SEQUENCE  { CHOICE { Signed Direction -- Signed Direction "+","-"
    GraphicString   -- Degrees
-
     SPACE -- Space Delimiter
-
    GraphicString   -- Minutes
-
-    Decimal_Point_Delimiter  OPTIONAL {” ”} -- Decimal Point Delimiter
-
+    Decimal_Point_Delimiter  OPTIONAL {" "} -- Decimal Point Delimiter
    GraphicString  OPTIONAL -- Decimal Minutes
-
  }
-
 DegreeDecimalDegreeSign
-
- ::= SEQUENCE  { CHOICE { Signed Direction -- Signed Direction “+”,“-“
-
+ ::= SEQUENCE  { CHOICE { Signed Direction -- Signed Direction "+","-"
    GraphicString   -- Degrees
-
     Decimal_Point_Delimiter  OPTIONAL -- Decimal Point Delimiter
-
    GraphicString  OPTIONAL -- Decimal Degrees
-
  }
-
 Cardinal Direction
-
  ::= SEQUENCE  { CHOICE { -- Cardinal Direction
-
-   GraphicString {“N”}  -- North indicator
-
-   GraphicString {“S”}  -- South indicator
-
-   GraphicString {“E”}  -- East indicator
-
-   GraphicString {“W”}  -- West indicator
-
-   SPACE OPTIONAL -- The Cardinal Direction indicator 
-
- }   -- of “N”,“S”,“E,“W” may be left +
--- blank or be a Space. In this +
--- case the value is assumed to  +
--- be “N” for Latitude and “E”  +
--- for Longitude. 
-
+   GraphicString {"N"}  -- North indicator
+   GraphicString {"S"}  -- South indicator
+   GraphicString {"E"}  -- East indicator
+   GraphicString {"W"}  -- West indicator
+   SPACE OPTIONAL -- The Cardinal Direction indicator
+ }   -- of "N","S","E,"W" may be left
+-- blank or be a Space. In this
+-- case the value is assumed to
+-- be "N" for Latitude and "E"
+-- for Longitude.
 Signed Direction
-
  ::= SEQUENCE  { CHOICE { -- Signed Direction
-
-   GraphicString {“+”}  -- North or East indicator
-
-   GraphicString {“-”}  -- South or West indicator
-
-   SPACE OPTIONAL -- The Signed Direction indicator 
-
- }   -- of “+” or “-” may be left +
--- blank or be a Space. In this +
--- case the value is assumed to  +
--- be “+”. 
-
+   GraphicString {"+"}  -- North or East indicator
+   GraphicString {"-"}  -- South or West indicator
+   SPACE OPTIONAL -- The Signed Direction indicator
+ }   -- of "+" or "-" may be left
+-- blank or be a Space. In this
+-- case the value is assumed to
+-- be "+".
 --   ---------------------------------------
-
 DirectPosition_FormattedCharacterString
-
  ::= SEQUENCE  { Coordinate  -- Lat_position
-
    Slash_Delimiter -- SlashDelimiter
-
    Coordinate -- Long_position
-
  }
-
 --   ---------------------------------------
-
--- A structured character string represents date and time.  
-
+-- A structured character string represents date and time.
 -- The format is    YYYY:MM:DD:hh:mm:ss:timeZone
-
 -- The sub fields are separated by the delimiter  :
-
 --    YYYY is the year    e.g.  2017
-
 --    MM is the month  e.g. 05   (May)
-
 --    DD is the day  e.g. 17
-
 --    hh is the hour  e.g. 13   (in 24 hour clock)
-
 --    mm is the minutes e.g.  15
-
 --    ss is the seconds  e.g.   00
-
---    timeZone is a shift from Greenwich Mean Time in hours 
-
---    e.g. -5 for Eastern North America (EST). 
-
+--    timeZone is a shift from Greenwich Mean Time in hours
+--    e.g. -5 for Eastern North America (EST).
 --    The plus sign + is optional for east of Greenwich.
-
- --  
-
+ --
 -- Therefore a date/time would be   2017:05:17:13:15:00:-5
-
 -- Any unknown fields may be represented by consecutive delimiters e.g.   ::
-
 -- Least significant fields and delimiters may be omitted. E.g. a date may be 2018:05:12
-
 DateTime
-
  ::= SEQUENCE { GraphicString OPTIONAL, -- centuaryAndYear
-
   COLON_Delimiter OPTIONAL, -- ColonDelimiter
-
   GraphicString OPTIONAL, -- month
-
   COLON_Delimiter OPTIONAL, -- ColonDelimiter
-
   GraphicString OPTIONAL, -- day
-
   COLON_Delimiter OPTIONAL, -- ColonDelimiter
-
   GraphicString OPTIONAL, -- hour
-
   COLON_Delimiter OPTIONAL, -- ColonDelimiter
-
   GraphicString OPTIONAL, -- minute
-
   COLON_Delimiter OPTIONAL, -- ColonDelimiter
-
   GraphicString OPTIONAL, -- second
-
   COLON_Delimiter OPTIONAL, -- ColonDelimiter
-
   GraphicString OPTIONAL -- timeZone
-
  }
-
 --   ---------------------------------------
-
 -- In an explicit text record oriented implementation a Fraction data type will be represented
-
 -- as the text string "0.xxxx..." where xxx... is the mantissa (fractional part of a number).
-
 Fraction ::= GraphicString
-
 --   ---------------------------------------
-
 -- In an explicit text record oriented implementation a Boolean data type will be represented
-
 -- as the text Yes or No.
-
-Boolean ::= CHOICE { 
-
-  GraphicString {“Yes”},
-
-  GraphicString {“No”}
-
+Boolean ::= CHOICE {
+  GraphicString {"Yes"},
+  GraphicString {"No"}
   }
-
-[source]
-----
 -- ---- Terminators and Delimiters ---
 TAB_Delimiter     ::= Graphic String { IA5 Code 09}
 COMMA_Delimiter    ::= Graphic String { IA5 Code 44}
@@ -494,7 +364,7 @@ EndOfBlockMarker
         CR_CR_Delimiter,    -- (IA5 Code 13,13)
         LF_LF_Delimiter,    -- (IA5 Code 10,10)
     }
-The EndOfFile is the sequence of characters ‘===- End of File ===’ followed by CR LF  (or CR followed by CR  or LF followed by LF). This is a block with a fixed content.
+The EndOfFile is the sequence of characters '===- End of File ===' followed by CR LF  (or CR followed by CR  or LF followed by LF). This is a block with a fixed content.
 EndOfFile
     ::= SEQUENCE {
         EndOfFileMarker    -- A type of block that contains
@@ -504,30 +374,18 @@ EndOfFile
         EndOfBlockMarker    -- An EndOfFile block is terminated
 -- by an EndOfBlockMarker like any other
 -- block. That is the full end of file
--- sequence is ‘===- End of File ===CRLFCRLF’
+-- sequence is '===- End of File ===CRLFCRLF'
     }
-EndOfFileMarker     ::= Graphic String {”=== End of File ===”}
+EndOfFileMarker     ::= Graphic String {"=== End of File ==="}
 -- ---- Specific Block Types ---
-----
-
 --  The type of a block is identified in the BlockDescriptorRecord. The first two blocks are a MetadataBlock,
-
--- and a GovernanceBlock. The MetadataBlock, and GovernanceBlock are identified by their location at the 
-
+-- and a GovernanceBlock. The MetadataBlock, and GovernanceBlock are identified by their location at the
 -- beginning of a data file. As such the content of the BlockDescriptorRecord for these blocks is optional. The
-
--- BlockDescriptorRecord is required for each of these block types but it may be blank; that is, it may 
-
+-- BlockDescriptorRecord is required for each of these block types but it may be blank; that is, it may
 -- consist of an EndOfRecordMarker. Also the MetadataBlock, and GovernanceBlock are required, but they may be
-
 -- empty; that is they may consist of only an EndOfBlockMarker. The contents of the metadata block is described
-
 -- the clauses 3.5.1 and 3.5.2.  Structurally both the MetadataBlock, and GovernanceBlock are simply blocks.
-
-[source]
-----
 MetadataBlock    ::= Block
 GoveranceBlock    ::= Block
-----
-
 --   ---------------------------------------
+----

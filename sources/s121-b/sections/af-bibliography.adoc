@@ -1,53 +1,85 @@
 [bibliography]
-[[annex-bibliography]]
 == Bibliography
 
-* [[[iho-s-57,IHO S-57]]] IHO Transfer Standard for Digital Hydrographic Data, November (November 2000) <  https://www.iho.int/iho_pubs/standard/S-57Ed3.1/31Main.pdf >
+* [[[IHO_S_57,IHO S-57]]], _IHO Transfer Standard for Digital Hydrographic Data,
+November (November 2000)_ https://www.iho.int/iho_pubs/standard/S-57Ed3.1/31Main.pdf
 
-* [[[iho-s-100,IHO S-100]]] IHO Universal Hydrographic Data Model (April 2017) <  https://www.iho.int/iho_pubs/standard/S-100/S-100_Ed_3/S-100_Edition_3.0.0.pdf >
+* [[[IHO_S_100,IHO S-100]]], _IHO Universal Hydrographic Data Model (April
+2017)_ https://www.iho.int/iho_pubs/standard/S-100/S-100_Ed_3/S-100_Edition_3.0.0.pdf
 
-* [[[iho-s-101,IHO S-101]]] IHO S-101 Electronic Navigational Chart Draft Product Specification
+* [[[IHO_S_101,IHO S-101]]], _IHO S-101 Electronic Navigational Chart Draft
+Product Specification_
 
-* [[[iho-s-121,IHO S-121]]] Product Specification for Maritime Limits and Boundaries
+* [[[IHO_S_121,IHO S-121]]], _Product Specification for Maritime Limits and
+Boundaries_
 
-* [[[iso-8601,ISO 8601]]] ISO 8601 Data elements and interchange formats— Information interchange— Representation of dates and times < https://www.iso.org/iso-8601-date-and-time-format.html >
+* [[[ISO_8601,ISO 8601]]], _Data elements and interchange formats -- Information
+interchange -- Representation of dates and times_
+https://www.iso.org/iso-8601-date-and-time-format.html
 
-* [[[iso-iec-8824-1-2015,ISO/IEC 8824-1:2015]]] Information technology -- Abstract Syntax Notation One (ASN.1) <  https://www.iso.org/standard/68350.html >
+* [[[ISO_IEC_8824_1_2015,ISO/IEC 8824-1:2015]]], _Information technology --
+Abstract Syntax Notation One (ASN.1)_ https://www.iso.org/standard/68350.html
 
-* [[[iso-19108,ISO 19108]]] ISO 19108:2002 Geographic information -- Temporal schema <  https://www.iso.org/standard/26013.html >
+* [[[ISO_19108_2002,ISO 19108:2002]]], _Geographic information -- Temporal
+schema_ https://www.iso.org/standard/26013.html
 
-* [[[iso-19115-2003,ISO 19115:2003]]] Geographic information – Metadata <  https://www.iso.org/standard/26020.html > and ISO 19115-1:2014 Geographic information – Metadata Part 1: Fundamentals <  https://www.iso.org/standard/53798.html >
+* [[[ISO_19115_2003,ISO 19115:2003]]], _Geographic information -- Metadata_
+https://www.iso.org/standard/26020.html and ISO 19115-1:2014 _Geographic information --
+Metadata Part 1: Fundamentals_ https://www.iso.org/standard/53798.html
 
-* [[[iso-ts-19115-3-2016-geographic-information-metadata,ISO/TS 19115-3:2016 Geographic information -- Metadata…]]] -- Part 3: XML schema implementation for fundamental concepts <  https://www.iso.org/standard/32579.html >
+* [[[ISO_TS_19115_3_2016,ISO/TS 19115-3:2016]]], _Geographic information --
+Metadata -- Part 3: XML schema implementation for fundamental concepts_
+https://www.iso.org/standard/32579.html
 
-* [[[iso-19128-2005,ISO 19128:2005]]] Geographic information – Web map service interface (WMS) <  https://www.iso.org/standard/32546.html >
+* [[[ISO_19128_2005,ISO 19128:2005]]], _Geographic information -- Web map
+service interface (WMS)_ https://www.iso.org/standard/32546.html
 
-* [[[iso-19136-2007,ISO 19136:2007]]] Geographic information -- Geography Markup Language (GML) <  https://www.iso.org/standard/32554.html >
+* [[[ISO_19136_2007,ISO 19136:2007]]], _Geographic information -- Geography
+Markup Language (GML)_ https://www.iso.org/standard/32554.html
 
-* [[[iso-19142-2010,ISO 19142:2010]]] Geographic information – Web Feature Service <  https://www.iso.org/standard/42136.html  >
+* [[[ISO_19142_2010,ISO 19142:2010]]], _Geographic information -- Web Feature
+Service_ https://www.iso.org/standard/42136.html
 
-* [[[iso-19152-2012,ISO 19152:2012]]] Geographic information -- Land Administration Domain Model (LADM) <  https://www.iso.org/standard/51206.html >
+* [[[ISO_19152_2012,ISO 19152:2012]]], _Geographic information -- Land
+Administration Domain Model (LADM)_ https://www.iso.org/standard/51206.html
 
-* [[[ogc-catalogue-service-for-the-web,OGC Catalogue Service for the Web…]]] (CSW) V3.0 OGC # 12-168r6, 12-176r7, 07- <  http://www.opengeospatial.org/standards/cat >
+* [[[OGC_12_168r6,OGC 12-168r6]]], _OGC Catalogue Service for the Web (CSW) V3.0 OGC #
+12-168r6, 12-176r7, 07-_ http://www.opengeospatial.org/standards/cat
 
-* [[[ogc-geography-markup-language-gml-encoding,OGC Geography Markup Language (GML) Encoding…]]] Standard version 3.2.1 OGC # 07-036 with corrigendum 07-036r1 <  https://portal.opengeospatial.org/files/?artifact_id=74183&version=2 > together with GML - Extended schemas and encoding rules 10-129r1 <  https://portal.opengeospatial.org/files/?artifact_id=46568 >
+* [[[OGC_07_036,OGC 07-036]]], _OGC Geography Markup Language (GML) Encoding
+Standard version 3.2.1 OGC # 07-036 with corrigendum 07-036r1_
+https://portal.opengeospatial.org/files/?artifact_id=74183&version=2 _together
+with GML - Extended schemas and encoding rules 10-129r1_
+https://portal.opengeospatial.org/files/?artifact_id=46568
 
-* [[[ogc-web-feature-service-wfs-version,OGC Web Feature Service (WFS) version…]]] 2.0.2 OGC # 09-025r1 with corrigendum 09-025r1 <  http://docs.opengeospatial.org/is/09-025r2/09-025r2.html >
+* [[[OGC_09_025r1,OGC 09-025r1]]], _OGC Web Feature Service (WFS) version 2.0.2 OGC #
+09-025r1 with corrigendum 09-025r1_
+http://docs.opengeospatial.org/is/09-025r2/09-025r2.html
 
-* [[[ogc-opengis-web-map-service-wms,OGC OpenGIS Web Map Service (WMS)…]]] Implementation Specification OGC # 06-042 <  http://portal.opengeospatial.org/files/?artifact_id=14416 >
+* [[[OGC_06_042,OGC 06-042]]], _OGC OpenGIS Web Map Service (WMS) Implementation
+Specification OGC # 06-042_ http://portal.opengeospatial.org/files/?artifact_id=14416
 
-* [[[ogc-keyhole-markup-language-kml-2-2,OGC Keyhole Markup Language (KML) 2.2…]]] Document 12-147r2 <  http://www.opengeospatial.org/standards/kml >
+* [[[OGC_12_147r2,OGC 12-147r2]]], _OGC Keyhole Markup Language (KML) 2.2 Document
+12-147r2_ http://www.opengeospatial.org/standards/kml
 
-* [[[wc3-extensible-markup-language-xml-https-www-w3-org-xml,WC3 Extensible Markup Language (XML) <  https://www.w3.org/XML/…]]] >
+* [[[XML_W3C,XML W3C]]], _WC3 Extensible Markup Language (XML)_
+https://www.w3.org/XML/
 
-* [[[wc3-extensible-stylesheet-language-transform-xslt,WC3 Extensible Stylesheet Language Transform (XSLT)…]]] <  https://www.w3.org/TR/xslt/all/ >
+* [[[XSLT_W3C,XSLT W3C]]], _WC3 Extensible Stylesheet Language Transform (XSLT)_
+https://www.w3.org/TR/xslt/all/
 
-* [[[stanag-7170-ed-3-additional-military,STANAG 7170 Ed: 3 Additional Military…]]] Layers (AML) – Digital Geospatial Data Products - AGeoP-19 Edition A <  http://nso.nato.int/nso/zPublic/stanags/CURRENT/7170EFed03.pdf >
+* [[[STANAG_7170,STANAG 7170]]], _STANAG 7170 Ed: 3 Additional Military Layers
+(AML) -- Digital Geospatial Data Products - AGeoP-19 Edition A_
+http://nso.nato.int/nso/zPublic/stanags/CURRENT/7170EFed03.pdf
 
-* [[[stanag-4564-warship-electonic-chart-display,STANAG 4564 Warship Electonic Chart Display…]]] Information System (WECDIS) <  http://nso.nato.int/nso/classDoc.htm >
+* [[[STANAG_4564,STANAG 4564]]], _STANAG 4564 Warship Electonic Chart Display
+Information System (WECDIS)_ http://nso.nato.int/nso/classDoc.htm
 
-* [[[un-convention-on-the-law-of,UN Convention on the Law of…]]] the Sea (UNCLOS) <  http://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_e.pdf >
+* [[[UN_UNCLOS,UN UNCLOS]]], _UN Convention on the Law of the Sea (UNCLOS)_
+http://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_e.pdf
 
-* [[[esri-shape-file-the-shapefile-shp,Esri Shape File, The shapefile (.shp)…]]] spatial dta format, <  https://www.esri.com/library/whitepapers/pdfs/shapefile.pdf >
+* [[[ESRI_SHP,ESRI SHP]]], _Esri Shape File, The shapefile (.shp) spatial dta
+format_ https://www.esri.com/library/whitepapers/pdfs/shapefile.pdf
 
-* [[[teledyne-caris-hips-and-sips-data,Teledyne CARIS HIPS and SIPS data…]]] format <  http://www.teledynecaris.com/en/products/hips-and-sips/ >
+* [[[CARIS_HIPS,CARIS HIPS]]], _Teledyne CARIS HIPS and SIPS data format_
+http://www.teledynecaris.com/en/products/hips-and-sips/

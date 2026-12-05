@@ -2,9 +2,10 @@
 :series: S
 :docnumber: 121
 :doctype: standard
-:edition: 1.1.0
+:edition: 1.0.0
 :language: en
-:copyright-year: 2022
+:published-date: 2019-10
+:copyright-year: 2019
 :committee: hssc
 :workgroup: s-121pt
 :toclevels: 3
@@ -14,8 +15,6 @@
 :data-uri-image:
 :imagesdir: images
 :annex: Annex B – Data Product Format (Encoding)
-
-include::sections/00-front-matter.adoc[]
 
 include::sections/00-document-control.adoc[]
 
