@@ -1,0 +1,24 @@
+[bibliography]
+== Bibliography
+
+* [[[IHO_S_100_2,IHO S-100]]]
+
+* [[[ISO_3166_1_2013_2,ISO 3166-1:2013]]]
+
+* [[[ISO_19101_2003,ISO 19101:2003]]], _Geographic Information -- Reference model_
+
+* [[[ISO_19103_2003,ISO 19103:2003]]], _Geographic Information -- Conceptual schema language_
+
+* [[[ISO_19107_2003_2,ISO 19107:2003]]]
+
+* [[[ISO_19110_2005,ISO 19110:2005]]]
+
+* [[[ISO_19115_2003_2,ISO 19115:2003]]]
+
+* [[[ISO_19136_2007,ISO 19136:2007]]]
+
+* [[[ISO_19152_2012_2,ISO 19152:2012]]]
+
+* [[[NIMA_TR8350_2,10]]], _NIMA Technical Report TR8350.2 Department of Defense World Geodetic System 1984, Its Definition and Relationships with Local Geodetic Systems, Third Edition, National Geospatial-Intelligence Agency_
+
+* [[[W3C_XML,W3C XML]]]

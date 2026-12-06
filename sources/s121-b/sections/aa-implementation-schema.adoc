@@ -1,0 +1,138 @@
+[appendix,obligation=normative]
+[[annex-a]]
+== Implementation Schema
+
+The implementation schema is a derived schema from the schema presented in the
+S-121 Product Specification document. The S-121 schema is a hierarchical model
+that builds on the S-100 model and the <<ISO_19152_2012>> Land Administration
+Domain Model. The S-121 schema presented in the Product Specification document
+reflects this structure of classes being derived from other classes. There is
+a significant depth to the hierarchy of classes within classes due to the multiple
+sources.
+
+In order to make implementation easier an implementation schema has been developed.
+This schema deliberately flattens the structure pulling many linked and shared
+objects into classes as simple attributes. Also many data types have been simplified
+to allow them to be included in character strings to allow them to be output
+in an Explicit Text Format. The following figures present all of the classes
+from the S-121 model together, on the right with equivalent implementation classes.
+
+An example of the simplification of classes is the collapsing of the Object
+Identifier class Oid from a class with two parameters to a structured single
+character string of a particular format. <<figure-a-1>> shows the implementation
+of the class Oid as Oid_FormattedCharacterString.
+
+[[figure-a-1]]
+.Mapping of Oid to an Implementation Class
+image::figure-mapping-of-oid-to-an-implementation-class.png[]
+
+In an ArcGIS or other GIS system specific implementation the process may be
+refined one more step. The implementation classes may further be mapped to classes
+in the GIS system specific structure. This further level of mapping is not shown
+here because it is GIS system dependent.
+
+The S-100 standard allows for the specialization of features and information
+objects by the addition of attributes and the definition of any number of thematic
+attributes; however, it does not allow for the specialization of spatial attributes.
+This restriction is required to support display systems such as the Electronic
+Chart Display Information System (ECDIS). S-121 includes additional ways of
+describing position inherited from the ISO standard 19152. These are the description
+of a spatial attribute textually called "location by text" and the description
+of a position in a coordinate reference system different than that used to describe
+other positions. Both cases occur in real data. In order to ensure that the
+spatial information complies with S-100 an additional attribute class has been
+defined to carry the additional spatial attributes.
+
+The following series of figures are taken from the S-121 UML model and show
+the implementation classes related to each of the classes in the high level
+S-121 schema.
+
+[[figure-a-2]]
+.Implementation Class - S121_FeatureUnit
+image::figure-3-shows-the-spatial-attribute-implementation-classes.png[width=600]
+
+<<figure-a-3>> shows the Spatial Attribute Implementation classes.
+
+[[figure-a-3]]
+.Implementation Class - S121_SpatialAttribute
+image::image-44.png[width=600]
+
+<<figure-a-4>> shows the Location class. The geometry has reduced to as single
+Direct Position which is shown as a formatted character string.
+
+[[figure-a-4]]
+.Implementation Class - S121_Location
+image::figure-implementation-class-s121-location.png[]
+
+<<figure-a-5>> shows the Limit class. The geometry has been reduced to a structured
+PolyLine or Arc. A vertex string is a structured character string. The Arc by
+Centre and Circle by Centre structures are also allowed since they are supported
+in S-100.
+
+[[figure-a-5]]
+.Implementation Class - S121_Limit
+image::figure-implementation-class-s121-limit.png[]
+
+<<figure-a-6>> shows the Zone class. The geometry is done by Zone to Limit relationships.
+The S121_Surface object carries attributes about the geometry but not the actual
+geometry.
+
+[[figure-a-6]]
+.Implementation Class - S121_Zone
+image::figure-implementation-class-s121-zone.png[]
+
+<<figure-a-7>> shows the Space class. Space is essentially a zone with a reference
+point and a height. The position is a direct position and a vertical.
+
+[[figure-a-7]]
+.Implementation Class - S121_Space
+image::figure-8-shows-the-implementation-of-the-basic-administrative-unit-.png[]
+
+<<figure-a-8>> shows the implementation of the Basic Administrative Unit class.
+This is a simple class with only a few character string attributes.
+
+[[figure-a-8]]
+.Implementation Class - S121_BAUnit
+image::figure-9-shows-the-implementation-of-the-governance-class-this-simp.png[width=600]
+
+<<figure-a-9>> shows the implementation of the Governance class. This simple
+class remains essentially unchanged in the implementation model.
+
+[[figure-a-9]]
+.Implementation Class - S121_Governance
+image::figure-implementation-class-s121-governance.png[width=600]
+
+Each of the Rights, Restrictions and Responsibilities classes are treated separately.
+This is shown in <<figure-a-10>>, <<figure-a-11>> and <<figure-a-12>>. The MA_RRRshare
+attribute is shown as a Fraction data type and MA_RRRshareCheck is shown as
+Boolean. The fraction and Boolean also need to be represented as character string
+elements.
+
+[[figure-a-10]]
+.Implementation Class - S121_Right
+image::figure-implementation-class-s121-right.png[width=600]
+
+[[figure-a-11]]
+.Implementation Class - S121_Restriction
+image::figure-implementation-class-s121-restriction.png[width=600]
+
+[[figure-a-12]]
+.Implementation Class - S121_Responsibility
+image::figure-13-shows-the-s-121-partygroup-classes-the-composition-relati.png[]
+
+<<figure-a-13>> shows the S-121 PartyGroup classes. The composition relationship
+between S121_Party and S121_GroupParty can be implemented as a pointer (or set
+of pointers). The optional S121_PartyMember MA_partyShare attribute can be implemented
+as one to three attributes following the pointer.
+
+[[figure-a-13]]
+.Implementation Class - S121_PartyGroup
+image::image-54.png[width=600]
+
+<<figure-a-14>> shows the implementation of the class Source. This complex structure
+has been flattened to a single class with a lot of attributes, most of which
+are optional.
+
+[[figure-a-14]]
+.Implementation Class - S121_Source
+image::figure-implementation-class-s121-source.png[width=600]
