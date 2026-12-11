@@ -1241,7 +1241,6 @@ DEPENDENCIES
   moxml!
   pubid (~> 2.0)
   relaton (~> 3.0)
-  relaton-render (~> 3.0)
   suma!
 
 BUNDLED WITH

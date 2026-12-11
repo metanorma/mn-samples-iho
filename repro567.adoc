@@ -1,0 +1,13 @@
+= Document title
+:docnumber: 1234
+:committee: hssc
+:workgroup: ncwg
+:doctype: standard
+:language: en
+:script: Latn
+:edition: 1.0
+:copyright-year: 2026
+
+== Scope
+
+Text.
